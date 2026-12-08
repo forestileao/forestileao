@@ -2,7 +2,7 @@
 
 Software engineer with a background in Computer Engineering, working at the intersection of software architecture, infrastructure, and systems engineering.
 
-Currently building [SuperPlane](https://github.com/superplanehq/superplane), an open-source platform for engineering automation.
+Currently building [SuperPlane](https://github.com/superplanehq/superplane), an open source automation engine with built-in runners for coding agents.
 
 My technical interests include:
 
